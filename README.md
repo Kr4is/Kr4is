@@ -1,23 +1,25 @@
 <a href="https://brunocabado.com">
 <picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+<source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-<img src="assets/header-light.svg" alt="Bruno Cabado, Senior GenAI Engineer and PhD in Computer Science. Basketball players tracked on a court turn into a graph of agents." width="100%">
+<img src="assets/header-light.svg" alt="An agent run asks who Bruno Cabado is. An orchestrator sends four agents to look at engineering, research, projects and community, and an evaluator merges their findings into the answer below." width="100%">
 </picture>
 </a>
-
-<p align="center">
-<a href="https://brunocabado.com"><img src="assets/links/website.svg" alt="Website"></a>
-<a href="https://github.com/Kr4is/cv/releases/latest/download/Bruno_Cabado_AI_Engineer.pdf"><img src="assets/links/cv.svg" alt="CV"></a>
-<a href="https://www.linkedin.com/in/brunocabado/"><img src="assets/links/linkedin.svg" alt="LinkedIn"></a>
-<a href="https://brunocabado.com/blog/"><img src="assets/links/blog.svg" alt="Blog"></a>
-<a href="mailto:hi@brunocabado.com"><img src="assets/links/email.svg" alt="Email"></a>
-</p>
 
 # Hello, I'm Bruno Cabado 🎩
 
 Senior GenAI Engineer at [DEUS](https://www.deus.ai/) and PhD in Computer Science, based in A Coruña, Galicia.
 
 I build agentic LLM systems and take them to production: multi-agent pipelines, real-time voice, RAG, and the evaluation and observability around them. Before that I spent five years on real-time computer vision for live sports broadcasting, which became my [PhD thesis](https://ruc.udc.es/entities/publication/9627ef82-6e41-40e6-8c26-09a703c9c17b).
+
+<p>
+<a href="https://brunocabado.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/website-dark.svg"><img src="assets/links/website-light.svg" alt="Website"></picture></a>
+<a href="https://github.com/Kr4is/cv/releases/latest/download/Bruno_Cabado_AI_Engineer.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/cv-dark.svg"><img src="assets/links/cv-light.svg" alt="CV"></picture></a>
+<a href="https://www.linkedin.com/in/brunocabado/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://brunocabado.com/blog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/blog-dark.svg"><img src="assets/links/blog-light.svg" alt="Blog"></picture></a>
+<a href="mailto:hi@brunocabado.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg"><img src="assets/links/email-light.svg" alt="Email"></picture></a>
+</p>
 
 ### Projects
 
@@ -57,27 +59,27 @@ I also maintain a [C/C++ Extension Pack](https://marketplace.visualstudio.com/it
 ### Tech
 
 <p>
-<img src="assets/tech/langgraph.svg" alt="LangGraph">
-<img src="assets/tech/langchain.svg" alt="LangChain">
-<img src="assets/tech/mcp.svg" alt="MCP">
-<img src="assets/tech/langfuse.svg" alt="Langfuse">
-<img src="assets/tech/pytorch.svg" alt="PyTorch">
-<img src="assets/tech/opencv.svg" alt="OpenCV">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/langgraph-dark.svg"><img src="assets/tech/langgraph-light.svg" alt="LangGraph"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/langchain-dark.svg"><img src="assets/tech/langchain-light.svg" alt="LangChain"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/mcp-dark.svg"><img src="assets/tech/mcp-light.svg" alt="MCP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/langfuse-dark.svg"><img src="assets/tech/langfuse-light.svg" alt="Langfuse"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/pytorch-dark.svg"><img src="assets/tech/pytorch-light.svg" alt="PyTorch"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/opencv-dark.svg"><img src="assets/tech/opencv-light.svg" alt="OpenCV"></picture>
 </p>
 
 <p>
-<img src="assets/tech/python.svg" alt="Python">
-<img src="assets/tech/cpp.svg" alt="C++">
-<img src="assets/tech/sql.svg" alt="SQL">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/python-dark.svg"><img src="assets/tech/python-light.svg" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/cpp-dark.svg"><img src="assets/tech/cpp-light.svg" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/sql-dark.svg"><img src="assets/tech/sql-light.svg" alt="SQL"></picture>
 </p>
 
 <p>
-<img src="assets/tech/docker.svg" alt="Docker">
-<img src="assets/tech/aws.svg" alt="AWS">
-<img src="assets/tech/azure.svg" alt="Azure">
-<img src="assets/tech/linux.svg" alt="Linux">
-<img src="assets/tech/gitlab-ci.svg" alt="GitLab CI">
-<img src="assets/tech/github-actions.svg" alt="GitHub Actions">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/docker-dark.svg"><img src="assets/tech/docker-light.svg" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/aws-dark.svg"><img src="assets/tech/aws-light.svg" alt="AWS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/azure-dark.svg"><img src="assets/tech/azure-light.svg" alt="Azure"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/linux-dark.svg"><img src="assets/tech/linux-light.svg" alt="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/gitlab-ci-dark.svg"><img src="assets/tech/gitlab-ci-light.svg" alt="GitLab CI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/github-actions-dark.svg"><img src="assets/tech/github-actions-light.svg" alt="GitHub Actions"></picture>
 </p>
 
 ### Research
