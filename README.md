@@ -1,60 +1,41 @@
 # Hello, I'm Bruno Cabado 🎩
 
-I am an Artificial Intelligence Engineer and PhD Researcher specializing in Natural Language Processing, Computer Vision, and Deep Learning, currently based in Galicia, Spain. With a background that includes a degree in Computer Science and a Master's in High-Performance Computing, I have experience in the private sector with both large and small companies. My academic and professional journey has been focused on tackling complex problems and optimizing processes as much as possible. 
+Senior GenAI Engineer at [DEUS](https://www.deus.ai/) and PhD in Computer Science, based in A Coruña, Galicia.
 
-Currently, I am dedicated to developing AI-based applications and optimizing them for real-time use. I am also a passionate advocate for free and open-source software and enjoy sports, being a federated basketball player.
+I build agentic LLM systems and take them to production: multi-agent pipelines, real-time voice, RAG, and the evaluation and observability around them. Before that I spent five years on real-time computer vision for live sports broadcasting, which became my [PhD thesis](https://ruc.udc.es/entities/publication/9627ef82-6e41-40e6-8c26-09a703c9c17b).
 
-### Trajectory
+[Website](https://brunocabado.com) · [CV](https://github.com/Kr4is/cv/releases/latest/download/Bruno_Cabado_AI_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/brunocabado/) · [Blog](https://brunocabado.com/blog/) · [Email](mailto:hi@brunocabado.com)
 
-- 💼 **AI Engineer**
-- 🔭 **PhD in Artificial Intelligence**
-- 🔭 **Master's degree in Computer Science**
-- 🔭 **Bachelor's degree in Computer Engineering**
-- ⚙️ Mastering: `.py`, `.cpp`
-- 👯 I’m looking to collaborate on **Open Source** projects
-- 💬 I'm mostly active within the **Free and Open Source** communities
+### Projects
 
-### Languages
+| Project | What it does | |
+| --- | --- | --- |
+| [Decision Lab](https://github.com/Kr4is/jev-decision-lab) | Compares a decision model with LLMs on your own support tickets | [demo](https://decision-lab.brunocabado.com) |
+| [Albricias](https://github.com/Kr4is/albricias) | Prints a vintage newspaper front page from anyone's GitHub activity | [demo](https://albricias.brunocabado.com) |
+| [OCT Vision](https://github.com/Kr4is/octApp) | Measures the gap between cornea and contact lens in eye scans | [demo](https://oct.brunocabado.com) |
+| [Fuel MCP](https://github.com/Kr4is/fuel-mcp) | MCP server that gives LLMs live fuel prices in Spain | [post](https://brunocabado.com/blog/fuel-mcp/) |
+| [C/C++ Extension Pack](https://github.com/Kr4is/cpptools-extension-pack) | The VS Code extensions I use for C++ development | [install](https://marketplace.visualstudio.com/items?itemName=Kr4is.cpptools-extension-pack) |
 
-<code><img height="20" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/c.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_cpp3.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/python.svg"></code>
-<code><img height="20" src="https://icon.horse/icon/www.markdownguide.org"></code>
+The rest are on [my website](https://brunocabado.com/projects/), and some older ones on [GitLab](https://gitlab.com/Kr4is).
 
-### Technologies
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/opencv/opencv.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/latex/latex.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_cmake.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_conan.svg"></code>
-<code><img height="20" src="https://cdn.iconscout.com/icon/free/png-128/ffmpeg-569477.png"></code>
-<code><img height="20" src="https://static.wikia.nocookie.net/logopedia/images/3/35/Tux.svg/revision/latest?cb=20210707041309"></code>
-<code><img height="20" src="https://cdn.icon-icons.com/icons2/2699/PNG/512/pytorch_logo_icon_170820.png"></code>
-<code><img height="20" src="https://icon.horse/icon/www.pytorchlightning.ai"></code>
-<code><img height="20" src="https://icon.horse/icon/mlflow.org"></code>
+### Research
 
-### Tools
-<code><img height="20" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/bash.svg"></code>
-<code><img height="20" src="https://icon.horse/icon/www.zsh.org"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/git.svg"></code>
-<code><img height="20" src="https://icon.horse/icon/about.gitlab.com"></code>
-<code><img height="20" src="https://icon.horse/icon/github.com"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_vscode.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_precommit.svg"></code>
-<code><img height="20" src="https://icon.horse/icon/dvc.org"></code>
-<code><img height="20" src="https://img.stackshare.io/service/2197/tmux.png"></code>
-<code><img height="20" src="https://icon.horse/icon/gnome-terminator.org"></code>
+- [Real-time analysis of indoor sports game situations](https://doi.org/10.1016/j.eswa.2026.132318), Expert Systems with Applications, 2026
+- [From raw feeds to curated clips](https://doi.org/10.3233/FAIA251467), ECAI 2025
+- [Beyond the Premier](https://doi.org/10.1109/CVPRW63382.2024.00343), CVPR Workshops 2024
 
-### Contact
+[All publications](https://brunocabado.com/research/)
 
-- Website: [brunocabado.com](https://brunocabado.com)
-- GitHub: [github.com/brunocabado](https://github.com/brunocabado)
-- GitLab: [gitlab.com/brunocabado](https://gitlab.com/brunocabado)
-- LinkedIn: [linkedin.com/in/brunocabado](https://www.linkedin.com/in/brunocabado)
-- Twitter: [twitter.com/brunocabado](https://twitter.com/brunocabado)
-- Instagram: [instagram.com/brunocabado](https://instagram.com/brunocabado)
-- Discord: [discord.com/users/brunocabado](https://discord.com/users/brunocabado)
+### Tech
 
-If you like what i do, maybe consider buying me a coffee/tea 🤙:
+- **AI:** LangGraph, LangChain, MCP, Langfuse, PyTorch, OpenCV
+- **Languages:** Python, C++, SQL
+- **Infrastructure:** Docker, AWS, Azure, Linux, GitLab CI, GitHub Actions
 
-<a href="https://www.buymeacoffee.com/brunocabado" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" width="150" ></a>
+### Community
+
+I'm a long-time member of [GPUL](https://gpul.org), A Coruña's Linux and free software association, where I co-founded [HackUDC](https://hackudc.gpul.org). With The Atlantic Community I help organize [1hack](https://1hack.eu) and [AtlanticaConf](https://atlanticaconf.com). I also [give talks](https://brunocabado.com/speaking/) and play basketball 🏀
+
+If you want to chat about AI, open source or tech events in Galicia, [write to me](mailto:hi@brunocabado.com).
+
+<a href="https://www.buymeacoffee.com/brunocabado"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy me a coffee" width="150"></a>
